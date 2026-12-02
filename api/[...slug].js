@@ -12,7 +12,6 @@ const handlers = {
   'capcut': require('../lib/handlers/capcut'),
   'pinterest-photo': require('../lib/handlers/pinterest-photo'),
   'pinterest-video': require('../lib/handlers/pinterest-video'),
-  'pinterest-search': require('../lib/handlers/pinterest-search'),
   'twitter': require('../lib/handlers/twitter'),
   'gdrive': require('../lib/handlers/gdrive'),
   'ytmp3': require('../lib/handlers/ytmp3'),
